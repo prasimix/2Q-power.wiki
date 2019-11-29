@@ -28,7 +28,9 @@ List here existing designs and products that have 2Q functionality that could be
 **Qoitech**  
 * [Otii Standard](https://www.qoitech.com/products/standard)  
    Sink current: 2.5 A  
+   Sink current, resolution: 39 µA  
    Sink voltage, external power supply: 0.85 - 5.0 V  
    Sample rate in 0 – 5 A range: 1 ksps  
    Sample rate in ±19 mA range: 4 ksps 
    Total accuracy: ±(0.1 % + 1.5 mV) 
+  
