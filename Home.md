@@ -10,3 +10,9 @@ There are several possible approaches depending on where and how it will be used
 * "Dissipative" medium voltage (max. 40-50 V), medium sinking current capability (max. 4-5 A)
 
    Similar to above model, but since sinking power could be considerable (up to e.g. 200 W), the module should comes with connectors for external power resistor. It's not an elegant solution, but it is cost efficient. Some people have suggested using a battery or supercap to store power from the DUT, but this has multiple problems. The first is that their capacity is limited, and so is its use. The battery solution has the added safety issue of transportation.
+
+* Bidirectional medium (max. 40-50 V), medium sinking current capability (max. 4-5 A)
+
+   This is the real deal, since it returns power from DUT back into the grid. This is also a much more complex concept because it requires a bidirectional AC / DC converter and a DC / DC converter. However, if designed well, this concept could scale (higher output voltages as well as power).
+
+   
