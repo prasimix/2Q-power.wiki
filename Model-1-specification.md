@@ -1,6 +1,8 @@
 **Digital features**
 * No on-board MCU
-* Equal or similar to DCP405: 2-ch 16-bit DAC, 4-ch 15-bit ADC, 16-bit I/O expander (could be upgraded to 32-bit if necessary), temperature sensor
+* Equal or similar to DCP405: 2-ch 16-bit DAC ([DAC8552](https://www.ti.com/product/DAC8552)), 4-ch 15-bit ADC ([ADS1120](https://www.ti.com/product/ADS1120)), 16-bit I/O expander ([MCP23S17](https://www.microchip.com/wwwproducts/en/MCP23S17)) (could be upgraded to 32-bit if necessary), temperature sensor
+* ADC max. sampling rate: 2 KSPS
+* DAC settling time: 10 uS
 * [DIB v1.0](https://www.envox.hr/eez/eez-dib/dib-v1-0-specification.html) interface: isolated SPI, non-isolated I2C for on-board EEPROM 
 * Optional: 2 x digital input + 2 x digital output
 
