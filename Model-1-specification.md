@@ -5,11 +5,11 @@
 * Optional: 2 x digital input + 2 x digital output
 
 **Analog features**
-* Remote sense input with reverse polarity protection (and detection)
-* Remote programming (voltage, optionally current)
+* Remote sense input with reverse polarity protection (and detection), similar to DCP405
+* Remote programming (voltage, optionally current), similar to DCP405
 
 **Power input**
-* +48 Vdc (Mean Well)
+* +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
 
 **Power output**
 * 0-20 V
