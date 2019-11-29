@@ -1,6 +1,12 @@
-**Digital interface**
+**Digital features**
+* No on-board MCU
 * Equal or similar to DCP405: 2-ch 16-bit DAC, 4-ch 15-bit ADC, 16-bit I/O expander (could be upgraded to 32-bit if necessary), temperature sensor
-* DIB v1.0 interface: isolated SPI, non-isolated I2C for on-board EEPROM 
+* [DIB v1.0](https://www.envox.hr/eez/eez-dib/dib-v1-0-specification.html) interface: isolated SPI, non-isolated I2C for on-board EEPROM 
+* Optional: 2 x digital input + 2 x digital output
+
+**Analog features**
+* Remote sense input with reverse polarity protection (and detection)
+* Remote programming (voltage, optionally current)
 
 **Power input**
 * +48 Vdc (Mean Well)
