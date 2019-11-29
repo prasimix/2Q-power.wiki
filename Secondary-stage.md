@@ -1,2 +1,2 @@
-Sync buck pre-regulator
-Post-regulator
+Sync buck pre-regulator  
+Post-regulator  
