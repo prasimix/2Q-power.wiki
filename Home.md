@@ -17,7 +17,7 @@ There are several possible approaches depending on where and how it will be used
 
 * Bidirectional high voltage (150 V and more), medium sinking current capability (max. 4-5 A)
 
-   Based on the previous concept, it would provide more testing capabilities for LEDs and PV cells.
+   Based on the above mentioned concept, it would provide more testing capabilities for LEDs and PV cells.
 
   
 
