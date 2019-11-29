@@ -13,3 +13,9 @@ List here existing designs and products that have 2Q functionality that could be
    Max. current per channel: 6 A  
    Resolutions down to 1 µV/10 nA  
    **500 ksample/s high-speed data logging**  
+
+**Tek/Keithley**
+* [2281S-20-6 Dynamic Model Battery Simulator](https://www.tek.com/tektronix-and-keithley-dc-power-supplies/2281s)
+
+**Keysight**  
+* [N6700 Modular Power System](https://www.keysight.com/en/pc-851482/n6700-modular-power-system?nid=-35714.0.00&cc=HR&lc=eng)
