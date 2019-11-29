@@ -1,0 +1,1 @@
+List here existing designs and products that have 2Q functionality that could be used, e.g. for comparison or to create a specification, and in the case of open source could also be used as a starting point for our design.
