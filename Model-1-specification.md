@@ -13,3 +13,4 @@
 * Current ranges: 0 to ±50 mA, 0 to ±1 A (or more)
 * Current set resolution: 2 uA, 100 uA
 * Current readout resolution: 2 uA, 100 uA
+* Transient response: < 50 uA
