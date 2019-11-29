@@ -1,6 +1,6 @@
 List here existing designs and products that have 2Q functionality that could be used, e.g. for comparison or to create a specification, and in the case of open source could also be used as a starting point for our design.
 
-**R&S**
+**R&S** (Germany)
 * [NGL200 Power supply series](https://www.rohde-schwarz.com/us/product/ngl200-productstartpage_63493-596117.html)  
    Max. output power: 120 W  
    Voltage per channel: 0 V to 20 V  
@@ -14,10 +14,10 @@ List here existing designs and products that have 2Q functionality that could be
    Resolutions down to 1 µV/10 nA  
    **500 ksample/s high-speed data logging**  
 
-**Tek/Keithley**
+**Tek/Keithley** (US/UK)
 * [2281S-20-6 Dynamic Model Battery Simulator](https://www.tek.com/tektronix-and-keithley-dc-power-supplies/2281s)
 
-**Keysight**  
+**Keysight** (US)
 * [B2900A Series Precision Source/Measure Unit (SMU)]()  
    Minimum source resolution: 1 pA /1 μV  
    Minimum measurement resolution: 100 fA/100 nV  
@@ -25,7 +25,7 @@ List here existing designs and products that have 2Q functionality that could be
    Arbitrary waveform generation and digitizing capabilities from 20 μs interval
 * [N6700 Modular Power System](https://www.keysight.com/en/pc-851482/n6700-modular-power-system?nid=-35714.0.00&cc=HR&lc=eng)
 
-**Qoitech**  
+**Qoitech** (Sweden)
 * [Otii Standard](https://www.qoitech.com/products/standard)  
    Sink current: 2.5 A  
    Sink current, resolution: 39 µA  
