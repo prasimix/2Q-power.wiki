@@ -3,7 +3,7 @@
 Make a two quadrant (2Q) power module with [DIB v1.0](https://www.envox.hr/eez/eez-dib/dib-v1-0-specification.html) interface that can be used with [EEZ BB3](https://www.envox.hr/eez/eez-bench-box-3/introduction.html) chassis.
 Existing [DCP405](https://www.envox.hr/eez/eez-bench-box-3/eez-dib-dcp405-power-module.html) module has sinking capability that is used for down-programmer that has limited sinking capacity and its current is not programmable. Hence a new module is required. 
 There are several possible approaches depending on where and how it will be used. I'll list some options here:
-* Model 1: "Dissipative" low voltage (max. 20 V), low sinking current capability (<1 A)
+* [Model 1](https://github.com/prasimix/2Q-power/wiki/Model-1-specification): "Dissipative" low voltage (max. 20 V), low sinking current capability (<1 A)
 
    That should be sufficient for testing battery powered devices. Sourcing current could be much higher (up to 5 A) for simulation of battery charging, but for discharging mentioned 1 A should be sufficient for most of scenarios. Current measurement (bidirectional) has to be in 2 ranges (or more?). Since max. possible sinking power is fairly low (20 W) all of that could be dissipated on-board (with assistance of heatsink and main BB3 fan). Power input is 48 Vdc.
 
