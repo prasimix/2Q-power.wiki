@@ -24,3 +24,11 @@ List here existing designs and products that have 2Q functionality that could be
    **Maximum output: 210 V, 3 A DC/10.5 A pulse**  
    Arbitrary waveform generation and digitizing capabilities from 20 μs interval
 * [N6700 Modular Power System](https://www.keysight.com/en/pc-851482/n6700-modular-power-system?nid=-35714.0.00&cc=HR&lc=eng)
+
+**Qoitech**  
+* [Otii Standard](https://www.qoitech.com/products/standard)  
+   Sink current: 2.5 A  
+   Sink voltage, external power supply: 0.85 - 5.0 V  
+   Sample rate in 0 – 5 A range: 1 ksps  
+   Sample rate in ±19 mA range: 4 ksps 
+   Total accuracy: ±(0.1 % + 1.5 mV) 
