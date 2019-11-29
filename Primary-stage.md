@@ -1,5 +1,5 @@
 ### Model 1, Model 2 
-Off-the-shelf AC/DC converter such as Mean Well used for DCP405
+Since this models are not bidirectional, an off-the-shelf AC/DC converter such as Mean Well should be used.
 
 ### Model 3, Model 4 
 PFC
