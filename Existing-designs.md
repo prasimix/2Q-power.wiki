@@ -5,7 +5,7 @@ List here existing designs and products that have 2Q functionality that could be
    Max. output power: 120 W  
    Voltage per channel: 0 V to 20 V  
    Max. current per channel: 6 A  
-   Load recovery time: < 30 µs  
+   **Load recovery time: < 30 µs**  
    Ripple and noise: < 500 µVRMS / < 1 mARMS  
 * [NGM200 Power supply series](https://www.rohde-schwarz.com/us/product/ngm200-productstartpage_63493-652229.html)  
    Max. output power: 120 W  
@@ -18,4 +18,9 @@ List here existing designs and products that have 2Q functionality that could be
 * [2281S-20-6 Dynamic Model Battery Simulator](https://www.tek.com/tektronix-and-keithley-dc-power-supplies/2281s)
 
 **Keysight**  
+* [B2900A Series Precision Source/Measure Unit (SMU)]()  
+   Minimum source resolution: 1 pA /1 μV  
+   Minimum measurement resolution: 100 fA/100 nV  
+   **Maximum output: 210 V, 3 A DC/10.5 A pulse**  
+   Arbitrary waveform generation and digitizing capabilities from 20 μs interval
 * [N6700 Modular Power System](https://www.keysight.com/en/pc-851482/n6700-modular-power-system?nid=-35714.0.00&cc=HR&lc=eng)
