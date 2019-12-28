@@ -1,5 +1,5 @@
 **Digital features**
-* No on-board MCU
+* No on-board MCU (this is not mandatory, i.e. we can add MCU if that can reduce overall cost)
 * Equal or similar to DCP405: 2-ch 16-bit DAC ([DAC8552](https://www.ti.com/product/DAC8552)), 4-ch 15-bit ADC ([ADS1120](https://www.ti.com/product/ADS1120)), 16-bit I/O expander ([MCP23S17](https://www.microchip.com/wwwproducts/en/MCP23S17)) (could be upgraded to 32-bit if necessary), temperature sensor
 * ADC max. sampling rate: 2 KSPS
 * DAC settling time: 10 uS
