@@ -7,15 +7,16 @@
 * Optional: 2 x digital input + 2 x digital output
 
 **Analog features**
-* Remote sense input with reverse polarity protection (and detection), similar to DCP405
-* Remote programming (voltage, optionally current), similar to DCP405
+* Optional: Remote sense input with reverse polarity protection (and detection), similar to DCP405
+* Optional: Remote programming (voltage, optionally current), similar to DCP405
 
 **Power input**
 * +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
 
 **Power output**
 * 0-20 V
-* 0 to ±1 A or more with sink power limitation to 20 W
+* 0 to ±2 A or more with cont. power limited to 20 W
+* Pulsed power could be as high as possible (even over 155 W dictated by Mean Well AC/DC converter). Pulse period could be anything from e.g. 10 us to 100 ms (we have to monitor temperature!)
 * Voltage set resolution: 2 mV
 * Voltage readout resolution: 2 mV
 * Current ranges: 0 to ±50 mA, 0 to ±1 A (or more)
