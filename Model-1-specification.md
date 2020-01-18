@@ -14,7 +14,7 @@
 * 2 x +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
 
 **Power output**
-* 0-20 V
+* 0-20 V or better (it could be up to 40 V)
 * 0 to ±2 A or more with cont. power limited to 20 W
 * Pulsed power could be as high as possible (even over 155 W dictated by Mean Well AC/DC converter). Pulse period could be anything from e.g. 10 us to 100 ms (we have to monitor temperature!)
 * Voltage set resolution: 2 mV
