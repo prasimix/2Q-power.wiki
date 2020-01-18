@@ -11,7 +11,7 @@
 * Optional: Remote programming (voltage, optionally current), similar to DCP405
 
 **Power input**
-* +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
+* 2 x +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
 
 **Power output**
 * 0-20 V
