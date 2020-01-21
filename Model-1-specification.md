@@ -9,6 +9,7 @@
 **Analog features**
 * Optional: Remote sense input with reverse polarity protection (and detection), similar to DCP405
 * Optional: Remote programming (voltage, optionally current), similar to DCP405
+* OE sync capability
 
 **Power input**
 * 2 x +48 Vdc (Mean Well or similar, dimensions limited to **160 x 97 x 40 mm**)
