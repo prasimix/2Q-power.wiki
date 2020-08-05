@@ -1,5 +1,12 @@
 List here existing designs and products that have 2Q functionality that could be used, e.g. for comparison or to create a specification, and in the case of open source could also be used as a starting point for our design.
 
+**LTC/Analog**
+* [LT1970](https://www.analog.com/media/en/technical-documentation/data-sheets/1970fe.pdf) (see its DS, internal circuits described on pg.10)  
+  See also article: _Power Op Amp Protects Load Circuitry with Precise Current Limiting_ in [Linear technology VOLUME XII NUMBER 3](https://www.analog.com/media/en/technical-documentation/lt-journal-article/LTMag_V12N3_Aug02.pdf)
+
+**TI**
+* [LM3886](lm3886), See discussion on [yu3ma forum](https://forum.yu3ma.net/thread-617.html): _Prepravka BatoMM u LAB PS_
+
 **R&S** (Germany)
 * [NGL200 Power supply series](https://www.rohde-schwarz.com/us/product/ngl200-productstartpage_63493-596117.html)  
    Max. output power: 120 W  
